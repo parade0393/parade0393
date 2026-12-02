@@ -1,16 +1,39 @@
-## Hi there 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
+  <img width="100%" src="assets/banner-light.svg" alt="parade0393 · Vue & open source">
+</picture>
 
-<!--
-**parade0393/parade0393** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+[简体中文](README.zh-CN.md)
 
-Here are some ideas to get you started:
+I maintain developer tools for Vue, with a focus on data-heavy interfaces and components that fit into existing design systems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured project
+
+### [vtable-guild](https://github.com/parade0393/vtable-guild)
+
+A customizable Vue 3 data table with row and column virtualization. Use the Ant Design Vue or Element Plus preset, or customize individual parts of the table.
+
+[Source](https://github.com/parade0393/vtable-guild) · [Documentation](https://parade0393.github.io/vtable-guild/) · [Playground](https://parade0393.github.io/vtable-guild/play/) · [npm](https://www.npmjs.com/package/@vtable-guild/vtable-guild)
+
+```sh
+npm install @vtable-guild/vtable-guild
+```
+
+## Recent public activity
+
+<!-- ACTIVITY:START -->
+- 2026-12-01 · Pushed commits to [parade0393/vtable-guild](https://github.com/parade0393/vtable-guild/commit/a773999469778b078e1de2a42f5bfc6ba9d69d30)
+- 2026-11-30 · Merged pull request [parade0393/vtable-guild#71](https://github.com/parade0393/vtable-guild/pull/71)
+- 2026-11-28 · Merged pull request [t8y2/dbx#15887](https://github.com/t8y2/dbx/pull/15887)
+- 2026-11-27 · Opened pull request [t8y2/dbx#15887](https://github.com/t8y2/dbx/pull/15887)
+- 2026-11-27 · Pushed commits to [parade0393/dbx](https://github.com/parade0393/dbx/commit/9413f341bbea0cb9c4e3098fc63bfbed9bdc0df0)
+<!-- ACTIVITY:END -->
+
+[View GitHub activity](https://github.com/parade0393?tab=overview)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg">
+  <img width="100%" src="assets/footer-light.svg" alt="">
+</picture>
