@@ -23,11 +23,11 @@ npm install @vtable-guild/vtable-guild
 ## 近期公开活动
 
 <!-- ACTIVITY:START -->
+- 2026-12-07 · 推送提交至 [parade0393/dbx](https://github.com/parade0393/dbx/commit/ec3a357deb699bc8e45ae1398b2b1a82ef1d5ad6)
 - 2026-12-06 · 开启拉取请求 [t8y2/dbx#16369](https://github.com/t8y2/dbx/pull/16369)
 - 2026-12-06 · 推送提交至 [parade0393/dbx](https://github.com/parade0393/dbx/commit/7f20a1245ce80868bb397c74880ccd5af65b5efa)
 - 2026-12-03 · 推送提交至 [parade0393/er-atlas](https://github.com/parade0393/er-atlas/commit/b406538a634eda39f71b6eb516a96767e1d2de31)
 - 2026-12-01 · 推送提交至 [parade0393/vtable-guild](https://github.com/parade0393/vtable-guild/commit/a773999469778b078e1de2a42f5bfc6ba9d69d30)
-- 2026-11-30 · 合并拉取请求 [parade0393/vtable-guild#71](https://github.com/parade0393/vtable-guild/pull/71)
 <!-- ACTIVITY:END -->
 
 [查看 GitHub 活动](https://github.com/parade0393?tab=overview)

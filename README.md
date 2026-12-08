@@ -23,11 +23,11 @@ npm install @vtable-guild/vtable-guild
 ## Recent public activity
 
 <!-- ACTIVITY:START -->
+- 2026-12-07 · Pushed commits to [parade0393/dbx](https://github.com/parade0393/dbx/commit/ec3a357deb699bc8e45ae1398b2b1a82ef1d5ad6)
 - 2026-12-06 · Opened pull request [t8y2/dbx#16369](https://github.com/t8y2/dbx/pull/16369)
 - 2026-12-06 · Pushed commits to [parade0393/dbx](https://github.com/parade0393/dbx/commit/7f20a1245ce80868bb397c74880ccd5af65b5efa)
 - 2026-12-03 · Pushed commits to [parade0393/er-atlas](https://github.com/parade0393/er-atlas/commit/b406538a634eda39f71b6eb516a96767e1d2de31)
 - 2026-12-01 · Pushed commits to [parade0393/vtable-guild](https://github.com/parade0393/vtable-guild/commit/a773999469778b078e1de2a42f5bfc6ba9d69d30)
-- 2026-11-30 · Merged pull request [parade0393/vtable-guild#71](https://github.com/parade0393/vtable-guild/pull/71)
 <!-- ACTIVITY:END -->
 
 [View GitHub activity](https://github.com/parade0393?tab=overview)
