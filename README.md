@@ -23,11 +23,11 @@ npm install @vtable-guild/vtable-guild
 ## Recent public activity
 
 <!-- ACTIVITY:START -->
+- 2026-12-09 · Pushed commits to [parade0393/er-atlas](https://github.com/parade0393/er-atlas/commit/82f6082d8d80890f3b27277f815aa5f3e2716030)
+- 2026-12-08 · Pushed commits to [parade0393/vtable-guild](https://github.com/parade0393/vtable-guild/commit/24e3297d8441d985a3b61218357d7c224c5052d1)
 - 2026-12-07 · Pushed commits to [parade0393/dbx](https://github.com/parade0393/dbx/commit/ec3a357deb699bc8e45ae1398b2b1a82ef1d5ad6)
 - 2026-12-06 · Opened pull request [t8y2/dbx#16369](https://github.com/t8y2/dbx/pull/16369)
 - 2026-12-06 · Pushed commits to [parade0393/dbx](https://github.com/parade0393/dbx/commit/7f20a1245ce80868bb397c74880ccd5af65b5efa)
-- 2026-12-03 · Pushed commits to [parade0393/er-atlas](https://github.com/parade0393/er-atlas/commit/b406538a634eda39f71b6eb516a96767e1d2de31)
-- 2026-12-01 · Pushed commits to [parade0393/vtable-guild](https://github.com/parade0393/vtable-guild/commit/a773999469778b078e1de2a42f5bfc6ba9d69d30)
 <!-- ACTIVITY:END -->
 
 [View GitHub activity](https://github.com/parade0393?tab=overview)
